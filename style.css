@@ -1,0 +1,172 @@
+/* 🌸 Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fff5f7, #f0f9ff);
+    color: #333;
+    min-height: 100vh;
+}
+
+/* 🌼 Header */
+header {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    background: linear-gradient(90deg, #a4508b, #5f0a87);
+    color: white;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    box-shadow: 0 5px 20px rgba(95, 10, 135, 0.3);
+}
+
+header h1 {
+    font-size: 2.8rem;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    margin-top: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* 🌿 Navigation */
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    list-style: none;
+    margin-top: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    background: rgba(255, 255, 255, 0.2);
+    color: #ffe6f7;
+}
+
+/* 🌸 Intro Section */
+section.intro {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+.intro h2 {
+    font-size: 2rem;
+    color: #5f0a87;
+    margin-bottom: 1rem;
+}
+
+/* 🌷 Button Style */
+.btn {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(90deg, #ff7eb9, #ff65a3, #7afcff);
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(255, 105, 180, 0.4);
+}
+
+/* 🌼 Content Cards */
+.content, .contact-form, .projects-grid {
+    max-width: 950px;
+    margin: 3rem auto;
+    padding: 2rem;
+    background: #ffffffb0;
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* 🌺 Project Cards */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.8rem;
+}
+
+.card {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    padding: 1.8rem;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: linear-gradient(135deg, #ffe6f7, #e6f7ff);
+}
+
+/* 🌻 Contact Form */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input, .contact-form textarea {
+    padding: 0.9rem;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    border-color: #a4508b;
+    box-shadow: 0 0 8px rgba(164, 80, 139, 0.3);
+    outline: none;
+}
+
+.contact-form button {
+    background: linear-gradient(90deg, #a4508b, #5f0a87);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: linear-gradient(90deg, #ff65a3, #ff7eb9);
+    transform: translateY(-2px);
+}
+
+/* 🌙 Footer */
+footer {
+    text-align: center;
+    padding: 1.8rem;
+    background: linear-gradient(90deg, #5f0a87, #a4508b, #ff65a3);
+    color: white;
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    margin-top: 2rem;
+    box-shadow: 0 -5px 15px rgba(0,0,0,0.1);
+}
